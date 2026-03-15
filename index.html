@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Ridki Ramdani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-bar"></div>
+    <span class="loader-text">Loading...</span>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">[</span>RDK<span class="logo-bracket">]</span>
+    </a>
+    <nav class="nav-menu">
+      <a href="#about" class="nav-link" data-text="Tentang">Tentang</a>
+      <a href="#work" class="nav-link" data-text="Karya">Karya</a>
+      <a href="#experience" class="nav-link" data-text="Karir">Karir</a>
+      <a href="#contact" class="nav-link" data-text="Kontak">Kontak</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">01 — Tentang</a>
+    <a href="#work" class="mobile-link">02 — Karya</a>
+    <a href="#experience" class="mobile-link">03 — Karir</a>
+    <a href="#contact" class="mobile-link">04 — Kontak</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Tersedia untuk Proyek
+      </div>
+      <h1 class="hero-title">
+        <span class="line line-1">Ridki</span>
+        <span class="line line-2"><em>Ramdani</em></span>
+        <span class="line line-3">Here.</span>
+      </h1>
+      <p class="hero-role">Full Stack Developer <span class="sep">&</span> UI Designer</p>
+      <p class="hero-sub">Membangun produk digital yang elegan, fungsional, dan berdampak. Berbasis di <strong>Banjar, Indonesia</strong>.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-glow">Lihat Karya</a>
+        <a href="#contact" class="btn btn-ghost">Mari Bicara ↗</a>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <div class="hero-stat"><span class="stat-n" data-target="5">0</span><span class="stat-plus">+</span><p>Tahun</p></div>
+      <div class="hero-stat"><span class="stat-n" data-target="42">0</span><p>Proyek</p></div>
+      <div class="hero-stat"><span class="stat-n" data-target="18">0</span><p>Klien</p></div>
+    </div>
+    <a href="#about" class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>UI/UX Design</span><em>✦</em>
+      <span>Web Development</span><em>✦</em>
+      <span>React & Next.js</span><em>✦</em>
+      <span>Product Strategy</span><em>✦</em>
+      <span>Motion Design</span><em>✦</em>
+      <span>Branding</span><em>✦</em>
+      <span>Mobile Apps</span><em>✦</em>
+      <span>UI/UX Design</span><em>✦</em>
+      <span>Web Development</span><em>✦</em>
+      <span>React & Next.js</span><em>✦</em>
+      <span>Product Strategy</span><em>✦</em>
+      <span>Motion Design</span><em>✦</em>
+      <span>Branding</span><em>✦</em>
+      <span>Mobile Apps</span><em>✦</em>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="section-label">— 01 / Tentang Saya</div>
+          <h2 class="section-heading">Saya membuat hal <br><em>yang bermakna</em></h2>
+          <p>Halo! Saya seorang <strong>Full Stack Developer & UI Designer</strong> dengan 5+ tahun pengalaman membangun produk digital yang indah dan fungsional.</p>
+          <p>Saya percaya desain yang baik bukan hanya soal tampilan — tapi bagaimana sesuatu <strong>bekerja, dirasakan, dan berdampak</strong> bagi penggunanya.</p>
+          <p>Di luar layar, saya suka eksplorasi tipografi, menyeduh kopi manual, dan memotret kota dengan kamera film.</p>
+          <div class="about-links">
+            <a href="#" class="text-link">Download CV ↓</a>
+            <a href="#contact" class="text-link">Kontak Saya →</a>
+          </div>
+        </div>
+        <div class="about-right reveal delay-2">
+          <div class="skills-label">Tech Stack</div>
+          <div class="skills-list">
+            <div class="skill-row">
+              <span class="skill-name">React / Next.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">UI / UX Design</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">TypeScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">Node.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="96"></div></div>
+              <span class="skill-pct">96%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">AWS / Cloud</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+          <div class="about-tools">
+            <span>Figma</span><span>VS Code</span><span>Vercel</span>
+            <span>Supabase</span><span>Docker</span><span>Notion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="work-header reveal">
+        <div class="section-label">— 02 / Karya Pilihan</div>
+        <h2 class="section-heading">Proyek yang saya <em>banggakan</em></h2>
+      </div>
+      <div class="work-grid">
+
+        <article class="work-card work-card-lg reveal">
+          <div class="card-media">
+            <div class="card-thumb thumb-1">
+              <div class="thumb-inner">🛍️</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-num">01</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h3 class="card-title">Toko Digital Mewah</h3>
+            <p class="card-desc">Platform e-commerce premium dengan pengalaman belanja yang didesain ulang dari nol — dari browsing hingga checkout. Meningkatkan konversi 280%.</p>
+            <div class="card-tags">
+              <span>Next.js</span><span>Figma</span><span>Stripe</span><span>Tailwind</span>
+            </div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-1">
+          <div class="card-media">
+            <div class="card-thumb thumb-2"><div class="thumb-inner">📊</div></div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="card-num">02</span><span class="card-year">2024</span></div>
+            <h3 class="card-title">Dashboard Analytics</h3>
+            <p class="card-desc">Visualisasi data real-time untuk startup fintech. Data kompleks jadi keputusan nyata.</p>
+            <div class="card-tags"><span>React</span><span>D3.js</span><span>Python</span></div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-2">
+          <div class="card-media">
+            <div class="card-thumb thumb-3"><div class="thumb-inner">🎵</div></div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="card-num">03</span><span class="card-year">2023</span></div>
+            <h3 class="card-title">Aplikasi Musik Lokal</h3>
+            <p class="card-desc">Super-app musisi independen Indonesia: distribusi, monetisasi & komunitas.</p>
+            <div class="card-tags"><span>React Native</span><span>Node.js</span><span>AWS</span></div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-1">
+          <div class="card-media">
+            <div class="card-thumb thumb-4"><div class="thumb-inner">🏡</div></div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="card-num">04</span><span class="card-year">2023</span></div>
+            <h3 class="card-title">Platform Properti</h3>
+            <p class="card-desc">Redesign total portal properti nasional. Konversi naik 340% dalam 3 bulan.</p>
+            <div class="card-tags"><span>Vue.js</span><span>Laravel</span><span>Maps API</span></div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-2">
+          <div class="card-media">
+            <div class="card-thumb thumb-5"><div class="thumb-inner">🤖</div></div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="card-num">05</span><span class="card-year">2024</span></div>
+            <h3 class="card-title">AI Writing Assistant</h3>
+            <p class="card-desc">Tool penulisan AI untuk kreator konten Indonesia, dengan dukungan Bahasa Indonesia natural.</p>
+            <div class="card-tags"><span>OpenAI</span><span>Next.js</span><span>Supabase</span></div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-3">
+          <div class="card-media">
+            <div class="card-thumb thumb-6"><div class="thumb-inner">📱</div></div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="card-num">06</span><span class="card-year">2022</span></div>
+            <h3 class="card-title">Design System</h3>
+            <p class="card-desc">300+ komponen, 12 tema warna. Sistem desain komprehensif untuk perusahaan tech.</p>
+            <div class="card-tags"><span>Storybook</span><span>Figma</span><span>TypeScript</span></div>
+            <a href="#" class="card-link">Lihat Proyek <span>↗</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="exp-header reveal">
+        <div class="section-label">— 03 / Karir</div>
+        <h2 class="section-heading">Perjalanan <em>profesional</em></h2>
+      </div>
+      <div class="exp-list">
+        <div class="exp-item reveal">
+          <div class="exp-left">
+            <div class="exp-period">2022 — Sekarang</div>
+            <div class="exp-dot"></div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-role">Senior Product Designer</div>
+            <div class="exp-company">GoTo Group · Jakarta</div>
+            <div class="exp-desc">Memimpin desain produk untuk ekosistem super-app dengan 50M+ pengguna aktif. Kolaborasi lintas tim engineering, data, dan bisnis untuk menghadirkan fitur berdampak nyata.</div>
+            <div class="exp-skills"><span>Figma</span><span>Research</span><span>Design System</span><span>React</span></div>
+          </div>
+        </div>
+        <div class="exp-item reveal delay-1">
+          <div class="exp-left">
+            <div class="exp-period">2020 — 2022</div>
+            <div class="exp-dot"></div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-role">Full Stack Developer</div>
+            <div class="exp-company">Tokopedia · Jakarta</div>
+            <div class="exp-desc">Membangun dan mengoptimalkan fitur kritis di marketplace terbesar Indonesia. Arsitektur frontend berskala besar dengan React dan TypeScript.</div>
+            <div class="exp-skills"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span></div>
+          </div>
+        </div>
+        <div class="exp-item reveal delay-2">
+          <div class="exp-left">
+            <div class="exp-period">2018 — 2020</div>
+            <div class="exp-dot"></div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-role">UI/UX Designer</div>
+            <div class="exp-company">Freelance · Remote</div>
+            <div class="exp-desc">20+ proyek desain untuk startup & brand dari Indonesia, Singapura, dan Australia. Spesialisasi branding digital, mobile app, dan platform web.</div>
+            <div class="exp-skills"><span>Figma</span><span>Branding</span><span>Mobile</span><span>Web</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-bg-text">LET'S TALK</div>
+    <div class="container">
+      <div class="contact-inner reveal">
+        <div class="section-label">— 04 / Kontak</div>
+        <h2 class="contact-title">Punya ide <em>keren?</em></h2>
+        <p class="contact-sub">Saya selalu terbuka untuk proyek baru, kolaborasi menarik, atau sekadar ngobrol soal desain dan teknologi.</p>
+        <a href="mailto:ridkiramdani27@gmail.com" class="contact-email">ridkiramdani27@gmail.com</a>
+        <div class="contact-socials">
+          <a href="#" class="social-link">LinkedIn ↗</a>
+          <a href="#" class="social-link">GitHub ↗</a>
+          <a href="#" class="social-link">Instagram ↗</a>
+          <a href="#" class="social-link">X ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-logo">[RDK]</span>
+      <span class="footer-copy">© 2026 Ridki Ramdani. All rights reserved.</span>
+    </div>
+    <div class="footer-right">
+      <span>Dibuat dengan ☕ di Banjar, Indonesia</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
